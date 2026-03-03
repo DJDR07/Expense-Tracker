@@ -1,0 +1,1 @@
+{"expenses": [{"title": "KFC", "amount": 2000.0, "category": "Food", "date": "2026-02-23"}, {"title": "Petrol", "amount": 1000.0, "category": "Travel", "date": "2026-02-23"}, {"title": "Bus", "amount": 50.0, "category": "Travel", "date": "2026-02-23"}], "budget": 5000.0}

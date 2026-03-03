@@ -1,0 +1,106 @@
+{
+    "users": {
+        "admin": {
+            "password": "cool",
+            "budget": 58000,
+            "expenses": [
+                {
+                    "title": "KFC",
+                    "amount": 600,
+                    "category": "Food",
+                    "date": "2026-02-23"
+                },
+                {
+                    "title": "Petrol",
+                    "amount": 500,
+                    "category": "Travel",
+                    "date": "2026-02-22"
+                },
+                {
+                    "title": "ZARA",
+                    "amount": 2500,
+                    "category": "Shopping",
+                    "date": "2026-02-25"
+                },
+                {
+                    "category": "Shopping",
+                    "amount": 1000,
+                    "title": "Mani Textile",
+                    "date": "2026-01-09"
+                },
+                {
+                    "category": "Bills",
+                    "amount": 500,
+                    "title": "electrical bill",
+                    "date": "2026-02-26"
+                },
+                {
+                    "category": "Food",
+                    "amount": 100,
+                    "title": "Canteen",
+                    "date": "2026-02-27"
+                },
+                {
+                    "category": "food",
+                    "amount": 5000,
+                    "title": "kfc",
+                    "date": "2026-02-11"
+                },
+                {
+                    "category": "food",
+                    "amount": 800,
+                    "title": "kfc",
+                    "date": "2026-02-17"
+                },
+                {
+                    "category": "Food",
+                    "amount": 1000,
+                    "title": "Canteen",
+                    "date": "2026-03-03"
+                }
+            ],
+            "budgets": {
+                "daily": 0,
+                "weekly": 0,
+                "monthly": 0,
+                "yearly": 0
+            }
+        },
+        "fahee": {
+            "password": "k",
+            "budget": 50000,
+            "expenses": [
+                {
+                    "title": "food street",
+                    "amount": 3000,
+                    "category": "food",
+                    "date": "2026-02-14"
+                }
+            ]
+        },
+        "brindhaa": {
+            "password": "171007",
+            "budget": 2000,
+            "expenses": [
+                {
+                    "category": "out college",
+                    "amount": 400,
+                    "title": "panipuri",
+                    "date": "2026-02-25"
+                }
+            ]
+        },
+        "Radhika": {
+            "password": "Kiran2009",
+            "budget": 85000,
+            "expenses": [
+                {
+                    "category": "Maintanence Expenses",
+                    "amount": 1179,
+                    "title": "Telephone Charges",
+                    "date": "2026-02-24"
+                }
+            ]
+        }
+    }
+}
